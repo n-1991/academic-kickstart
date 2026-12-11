@@ -1,0 +1,23 @@
+{{/* Display author list. */}}
+{{/* Site override of the theme partial: a co-author without a profile page on this
+     site is linked to their own website if they are listed in `data/author_links.toml`. */}}
+
+{{ $taxonomy := "authors" }}
+{{ with .Param $taxonomy }}
+  {{ $link_authors := site.Params.link_authors | default true }}
+  {{ range $index, $value := . }}
+    {{- $profile_page := site.GetPage (printf "/%s/%s" $taxonomy (. | anchorize)) -}}
+    {{- $name := $profile_page.Params.name | default ($value|markdownify) -}}
+    {{- $external := index (site.Data.author_links | default dict) $value -}}
+    {{- if gt $index 0 }}, {{ end -}}
+    <span>
+      {{- if $external -}}
+        <a href="{{$external}}" target="_blank" rel="noopener">{{$name}}</a>
+      {{- else if and $profile_page $link_authors -}}
+        <a href="{{$profile_page.RelPermalink}}">{{$name}}</a>
+      {{- else -}}
+        {{$name}}
+      {{- end -}}
+    </span>
+  {{- end -}}
+{{ end }}
