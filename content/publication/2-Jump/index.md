@@ -1,5 +1,6 @@
 ---
 title: "Firm Decisions under Jump-Diffusive Dynamics"
+draft: true
 authors:
 - admin
 - Daniele Rinaldo
