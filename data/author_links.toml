@@ -1,0 +1,6 @@
+# Co-author websites.
+# A co-author listed here has their name linked to their website wherever
+# papers are listed. The name must match the one used under `authors:` in the
+# paper's index.md exactly. Add one line per person.
+
+"Sarah Meier" = "https://sarahmeier.info/"
