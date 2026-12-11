@@ -27,6 +27,11 @@
   name = "Working Papers"
   url = "#working-papers"
   weight = 50
+
+[[main]]
+  name = "Work in Progress"
+  url = "#work-in-progress"
+  weight = 55
   
 [[main]]
   name = "Contact"
