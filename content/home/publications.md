@@ -27,7 +27,7 @@ subtitle = ""
   [content.filters]
     tag = ""
     category = ""
-    publication_type = ""
+    publication_type = "2"  # 2 = journal articles only
     exclude_featured = true
   
 [design]
