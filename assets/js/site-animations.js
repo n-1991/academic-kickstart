@@ -12,7 +12,7 @@
   'use strict';
 
   // ---- Settings you can tweak -------------------------------------------
-  var PATTERN_SECTION = '#about'; // which homepage section gets the moving pattern
+  var PATTERN_SECTION = '#none'; // which homepage section gets the moving pattern
   var LINE_COUNT = 22;            // number of contour lines
   var SPEED = 1;                  // 0.5 = half speed, 2 = double speed
   // -----------------------------------------------------------------------
