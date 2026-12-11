@@ -1,0 +1,59 @@
+// Site-specific styling (loaded after the Academic theme's own styles).
+
+// ---------------------------------------------------------------------------
+// Moving contour-line pattern behind the Biography section.
+// Drawn by assets/js/site-animations.js; the colours below set the line colour.
+// ---------------------------------------------------------------------------
+.home-section.has-bg-pattern {
+  position: relative;
+  overflow: hidden;
+
+  > .container {
+    position: relative; // keeps the text above the pattern
+    z-index: 1;
+  }
+}
+
+.bg-pattern {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  color: rgb(18, 122, 98); // line colour in day mode
+  // Fade the lines out towards the top so the menu and heading stay clean.
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.35) 0%, #000 55%);
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.35) 0%, #000 55%);
+}
+
+.dark .bg-pattern {
+  color: rgb(96, 204, 170); // line colour in night mode
+}
+
+// ---------------------------------------------------------------------------
+// Sections and papers fade in as the visitor scrolls to them.
+// The `reveal` class is only ever added by the script, so with JavaScript off
+// (or "reduce motion" on) everything is simply visible.
+// ---------------------------------------------------------------------------
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+
+  &.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media print {
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .bg-pattern {
+    display: none;
+  }
+}
