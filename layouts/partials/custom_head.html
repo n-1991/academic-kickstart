@@ -1,0 +1,6 @@
+{{/* Start downloading the homepage background photo straight away, so it is
+     ready by the time the page is drawn. If you change the photo in
+     content/home/about.md, change the file name here too. */}}
+{{ if .IsHome }}
+<link rel="preload" as="image" href="{{ "img/bg-hippos.jpg" | relURL }}">
+{{ end }}
