@@ -1,0 +1,22 @@
+# Colour theme for nehadeopa.com: deep forest greens with ochre links.
+# Selected with  theme = "Forest"  in config/_default/params.toml.
+# To go back to the old blue look, set  theme = "Mr Robot"  there.
+
+# Theme metadata
+name = "Forest"
+
+# Is theme light or dark?
+light = false
+
+# Primary (links, buttons, highlights)
+primary = "rgb(222, 170, 92)"
+
+# Menu
+menu_primary = "rgb(17, 26, 21)"
+menu_text = "rgb(222, 170, 92)"
+menu_text_active = "rgba(255,255,255,1)"
+menu_title = "rgb(214, 208, 190)"
+
+# Home sections (background of every homepage section)
+home_section_odd = "rgb(22, 32, 27)"
+home_section_even = "rgb(26, 38, 32)"
