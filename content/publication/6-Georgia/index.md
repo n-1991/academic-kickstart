@@ -35,6 +35,10 @@ links:
   url: https://link.springer.com/article/10.1007/s00148-025-01092-5?utm_source=rct_congratemailt&utm_medium=email&utm_campaign=oa_20250227&utm_content=10.1007/s00148-025-01092-5
 - name: Codes
   url: https://github.com/n-1991/Georgia-Codes  
+- name: New York Times
+  url: https://www.nytimes.com/2025/06/15/opinion/birth-rate-parenting-natalism.html
+- name: Podcast
+  url: https://open.spotify.com/episode/6p9dFHCSrsieXQvbcyEREd
 #   url: https://arxiv.org/abs/2005.11500
 # name: Latest Version
 # url_pdf: 
