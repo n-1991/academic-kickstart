@@ -57,3 +57,19 @@
     display: none;
   }
 }
+
+// ---------------------------------------------------------------------------
+// Sections with a background photo: the theme underlines every link in white
+// there. Keep paper titles and co-author names clean, as in the other sections.
+// ---------------------------------------------------------------------------
+.home-section.dark {
+  .article-title a:not(.btn):not(.hero-cta-alt),
+  .article-metadata a:not(.btn):not(.hero-cta-alt) {
+    text-decoration: none;
+  }
+
+  .article-title a:not(.btn):not(.hero-cta-alt):hover,
+  .article-metadata a:not(.btn):not(.hero-cta-alt):hover {
+    text-decoration: underline;
+  }
+}
