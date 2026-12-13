@@ -73,3 +73,11 @@
     text-decoration: underline;
   }
 }
+
+// ---------------------------------------------------------------------------
+// Night mode: the theme paints the page itself (visible below Contact, behind
+// the copyright line) a slate blue. Match it to the forest-green sections.
+// ---------------------------------------------------------------------------
+body.dark {
+  background-color: rgb(17, 26, 21);
+}
