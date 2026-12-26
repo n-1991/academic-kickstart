@@ -81,3 +81,12 @@
 body.dark {
   background-color: rgb(17, 26, 21);
 }
+// ---------------------------------------------------------------------------
+// Phones and tablets: iPhone/iPad Safari can't show "fixed" background photos
+// and leaves the section blank. Let the photo scroll with the page there.
+// ---------------------------------------------------------------------------
+@media (max-width: 1024px), (hover: none) {
+  .home-section.parallax {
+    background-attachment: scroll;
+  }
+}
