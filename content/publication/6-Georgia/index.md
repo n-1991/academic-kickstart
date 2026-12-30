@@ -37,7 +37,7 @@ links:
   url: https://github.com/n-1991/Georgia-Codes  
 - name: New York Times
   url: https://www.nytimes.com/2025/06/15/opinion/birth-rate-parenting-natalism.html
-- name: Podcast
+- name: Science Vs
   url: https://open.spotify.com/episode/6p9dFHCSrsieXQvbcyEREd
 #   url: https://arxiv.org/abs/2005.11500
 # name: Latest Version
